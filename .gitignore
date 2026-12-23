@@ -1,0 +1,24 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE metadata
+.idea/
+.vscode/
+
+# Executables / local binaries
+*.exe
+
+# Environment / OS files
+.env
+.DS_Store
+Thumbs.db
